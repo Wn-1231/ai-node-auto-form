@@ -1,0 +1,28 @@
+<!-- public/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>A 页面 - 拟真配置商品</title>
+</head>
+<body>
+  <h1>AI 拟真配置商品平台</h1>
+  <button onclick="simulate()">拟真创建商品</button>
+  <div style="margin-top:20px;">
+    <strong>拟真过程：</strong>
+    <iframe id="simIframe" width="100%" height="500" frameborder="0"></iframe>
+  </div>
+
+  <script>
+    function simulate() {
+      const formData = {
+        title: "AI智能耳机",
+        price: 299,
+        category: "数码"
+      };
+      const encoded = encodeURIComponent(JSON.stringify(formData));
+      document.getElementById('simIframe').src = `/simulate/product_create?data=${encoded}`;
+    }
+  </script>
+</body>
+</html>

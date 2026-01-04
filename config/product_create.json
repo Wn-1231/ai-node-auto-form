@@ -1,0 +1,25 @@
+{
+    "name": "商品创建页面",
+    "url": "http://localhost:3000/b.html",
+    "fields": {
+      "title": {
+        "selector": "#product-name",
+        "type": "text"
+      },
+      "price": {
+        "selector": "#price",
+        "type": "number"
+      },
+      "category": {
+        "selector": "#category-select",
+        "type": "select",
+        "mapping": {
+          "数码": "1",
+          "服装": "2"
+        }
+      },
+      "submitBtn": {
+        "selector": "#submit-button"
+      }
+    }
+  }
